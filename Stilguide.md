@@ -29,3 +29,6 @@ Input fields ska vara simpla rektangulära block med en tydlig kant. Texten som 
 * text-decoration none
 
 ![bild exempel](https://github.com/itggot-oscar-sjocrona/Sunshine/blob/master/misc/button.PNG?raw=true)
+
+# Reklam
+Reklamen på sidan ska i desktop version konstant ligga som ett fält i höger kanten medans i mobil versionen ska den agera som en popup ad på startsidan.
