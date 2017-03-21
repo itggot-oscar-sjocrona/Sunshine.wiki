@@ -2,7 +2,7 @@
 Sunshine är baserad på att den ska vara lätt och simpel att använda för stressade föräldrar. Därför så används i sunshine ett svart-vitt gränssnitt för att ge en tydlig kontrast. De undantag för färger som finns är headern som ska ha text med färgen #F2FB04 och bilder som markerar väderinställningarna ska vara tydliga och färgglada för att göra sidan lätt att navigera.
 
 # Typography
-Standard font Segoe UI för att göra sidan lätt att läsa och navigera.
+Standard font Arial för att göra sidan lätt att läsa och navigera.
 Header font TOYSRUS-BABIESRUS-32273
 
 # Sliders
