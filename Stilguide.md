@@ -1,6 +1,15 @@
 # Color
 Sunshine är baserad på att den ska vara lätt och simpel att använda för stressade föräldrar. Därför så används i sunshine ett svart-vitt gränssnitt för att ge en tydlig kontrast. De undantag för färger som finns är headern som ska ha text med färgen #F2FB04 och bilder som markerar väderinställningarna ska vara tydliga och färgglada för att göra sidan lätt att navigera.
 
+# Typography
+Standard font Segoe UI för att göra sidan lätt att läsa och navigera.
+Header font TOYSRUS-BABIESRUS-32273
+
+# Sliders
+Sliders ska vara indelad i tio steg och använda en rektangel med border-radiusen 5px för att välja alternativ. Strecken som delar in slidern ska vara numererade från 1 till 10. Exempel på struktur syns i bilden nedan men bilden följer inte färg standarden.
+
+![exempel slider](https://github.com/itggot-oscar-sjocrona/Sunshine/blob/master/misc/sliders.PNG?raw=true)
+
 # Buttons
 * border-radius 2px
 * box-shadow: 3px 3px 3px #666666
