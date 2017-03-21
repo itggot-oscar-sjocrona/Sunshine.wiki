@@ -10,6 +10,14 @@ Sliders ska vara indelad i tio steg och använda en rektangel med border-radiuse
 
 ![exempel slider](https://github.com/itggot-oscar-sjocrona/Sunshine/blob/master/misc/sliders.PNG?raw=true)
 
+# Input fields
+Input fields ska vara simpla rektangulära block med en tydlig kant. Texten som beskriver inputen ska placeras ovanför blocket och ligga jämnt med blocket i vänster kanten. De undantag för text när det gäller input fields är att de kan ha text i sig när det gäller datum och liknande se exempel nedan. Ett annat undatag är när det gäller stora fields som ska ta emot mycket information på t.ex fråga då ska frågan vara centrerad över blocket
+* border 2px
+
+![](https://github.com/itggot-oscar-sjocrona/Sunshine/blob/master/misc/textfield.PNG?raw=true)
+
+![](https://github.com/itggot-oscar-sjocrona/Sunshine/blob/master/misc/textfield2.PNG?raw=true)
+
 # Buttons
 * border-radius 2px
 * box-shadow: 3px 3px 3px #666666
