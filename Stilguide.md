@@ -3,7 +3,7 @@ Sunshine är baserad på att den ska vara lätt och simpel att använda för str
 
 # Typography
 Standard font Segoe UI för att göra sidan lätt att läsa och navigera.
-Header font TOYSRUS-BABIESRUS-32273
+Header och timer font Times New Roman.
 
 # Sliders
 Sliders ska vara indelad i tio steg och använda en rektangel med border-radiusen 5px för att välja alternativ. Strecken som delar in slidern ska vara numererade från 1 till 10. Exempel på struktur syns i bilden nedan men bilden följer inte färg standarden och ska egentligen vara mörkare. 
